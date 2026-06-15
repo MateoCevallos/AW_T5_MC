@@ -1,0 +1,73 @@
+<div class="container my-5">
+
+  <div class="card shadow-sm">
+
+    <!-- HEADER IGUAL QUE PREGUNTAS -->
+    <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+      
+      <h5 class="mb-0">Listado de Respuestas</h5>
+
+      <button routerLink="/insertar-respuesta" class="btn btn-light btn-sm">
+        <i class="bi bi-plus-lg"></i> Nueva Respuesta
+      </button>
+
+    </div>
+
+    <!-- BODY -->
+    <div class="card-body p-0">
+
+      <div class="table-responsive">
+
+        <table class="table table-hover table-striped mb-0 align-middle">
+
+          <thead class="table-dark">
+            <tr>
+              <th scope="col" style="width: 5%;">ID</th>
+              <th scope="col" style="width: 35%;">Texto</th>
+              <th scope="col" style="width: 15%;">Correcta</th>
+              <th scope="col" style="width: 10%;">Orden</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            @if(lista.length > 0){
+
+              @for(respuesta of lista; track respuesta.id){
+                <tr>
+                  <th scope="row" class="text-muted">{{ respuesta.id }}</th>
+                  <td class="fw-bold">{{ respuesta.texto }}</td>
+                  <td>
+                    <span class="badge bg-info text-dark">
+                      {{ respuesta.esCorrecta }}
+                    </span>
+                  </td>
+                  <td>
+                    <span class="badge bg-secondary">
+                      {{ respuesta.orden }}
+                    </span>
+                  </td>
+                </tr>
+              }
+
+            }@else{
+
+              <tr>
+                <td colspan="4" class="text-center text-muted py-4">
+                  No hay respuestas
+                </td>
+              </tr>
+
+            }
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

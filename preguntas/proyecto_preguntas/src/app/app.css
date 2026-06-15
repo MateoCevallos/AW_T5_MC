@@ -1,0 +1,16 @@
+/* Barra de navegación verde escolar */
+.navbar {
+  background-color: #2E7D32 !important;
+  border-bottom: 4px solid #1B5E20;
+  font-family: 'Georgia', serif;
+}
+
+.navbar-brand, .nav-link {
+  color: #FFF9C4 !important;
+}
+
+.nav-link:hover {
+  background-color: #1B5E20;
+  border-radius: 4px;
+  color: #FFF176 !important;
+}

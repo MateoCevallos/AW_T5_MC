@@ -1,0 +1,14 @@
+/* Fondo tipo cuaderno */
+body {
+  background-color: #FFFDE7;
+  font-family: 'Georgia', serif;
+}
+
+/* Barra de regla decorativa arriba de cada sección */
+.ruler-bar {
+  height: 6px;
+  background: repeating-linear-gradient(
+    to right, #2E7D32 0px, #2E7D32 30px, #FFF176 30px, #FFF176 60px
+  );
+  margin-bottom: 16px;
+}

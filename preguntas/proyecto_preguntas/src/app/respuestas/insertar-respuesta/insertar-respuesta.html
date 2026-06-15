@@ -1,0 +1,43 @@
+<div class="container mt-4">
+
+  <div class="card shadow-sm p-4">
+
+    <h4 class="mb-3">Nueva Respuesta</h4>
+
+    <input type="hidden" [(ngModel)]="respuesta.preguntaId">
+
+    <div class="mb-2">
+      <label>Texto de la respuesta</label>
+      <input class="form-control" [(ngModel)]="respuesta.texto" placeholder="Escribe la respuesta">
+    </div>
+
+    <div class="mb-2">
+      <label>Orden</label>
+      <input type="number" class="form-control" [(ngModel)]="respuesta.orden">
+    </div>
+
+    <div class="mb-2">
+      <label>Motivo</label>
+      <input class="form-control" [(ngModel)]="respuesta.motivo">
+    </div>
+
+    <div class="form-check mb-3">
+      <input type="checkbox" class="form-check-input" [(ngModel)]="respuesta.esCorrecta">
+      <label class="form-check-label">Es correcta</label>
+    </div>
+
+    <div class="d-flex gap-2 mt-3">
+
+      <button class="btn btn-success" (click)="guardar()">
+        Guardar
+      </button>
+
+      <button routerLink="/respuestas" class="btn btn-secondary">
+        Cancelar
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

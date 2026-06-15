@@ -1,0 +1,40 @@
+/* Encabezado de tabla - verde pizarrón */
+.table-dark {
+  background-color: #1B5E20 !important;
+}
+
+/* Card contenedor */
+.card {
+  border: 2px solid #A5D6A7;
+  border-radius: 8px;
+  box-shadow: 2px 3px 0 #C8E6C9;
+}
+
+/* Header del card */
+.card-header {
+  background-color: #388E3C !important;
+  color: #FFFDE7 !important;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+}
+
+/* Filas alternas tipo libreta */
+.table tbody tr:nth-child(even) {
+  background-color: #F1F8E9;
+}
+
+.table tbody tr:hover {
+  background-color: #DCEDC8;
+}
+
+/* Botón nueva respuesta */
+.btn-primary {
+  background-color: #2E7D32 !important;
+  border-color: #1B5E20 !important;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #1B5E20 !important;
+}
